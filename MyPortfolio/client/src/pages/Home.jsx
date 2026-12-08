@@ -13,6 +13,9 @@ function Home() {
         see the projects I've worked on, check my education, and find the
         services I offer.
       </p>
+      <p>
+        This portfolio is automatically updated using GitGub and Render CI/CD.
+      </p>
 
       {/* Link works like NavLink but without the "active page" styling */}
       <Link to="/about" className="btn">
