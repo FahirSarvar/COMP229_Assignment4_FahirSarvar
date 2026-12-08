@@ -1,0 +1,31 @@
+{
+  "name": "myportfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "author": "Fahir Sarvar",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "dev": "npm run dev --prefix client",
+    "build": "npm install --prefix client && npm run build --prefix client"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "babel-loader": "^10.0.0",
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-jwt": "^8.5.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "lodash": "^4.17.21",
+    "mongoose": "^8.18.2"
+  }
+}
